@@ -18,7 +18,7 @@ def evaluate_rules(request):
 
     else:
         return {
-            "decision": "MANUAL_REVIEW",
+            "decision": "MANUAL_REVIEWS",
             "reason": "credit_score between 600 and 700"
         }
 
